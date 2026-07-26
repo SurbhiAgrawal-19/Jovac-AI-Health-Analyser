@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Health Report Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🩺 AI Health Report Analyzer</h1>
+
+        <p class="subtitle">
+            Paste your medical report below and get an AI-powered analysis.
+        </p>
+
+        <div class="card">
+
+            <label>Patient Name</label>
+
+            <input
+                type="text"
+                id="patientName"
+                placeholder="Enter Patient Name">
+
+            <label>Paste Health Report</label>
+
+            <textarea
+                id="report"
+                placeholder="Paste your blood report, vitamin report, CBC report etc."></textarea>
+
+            <button id="analyzeBtn">
+                Analyze Report
+            </button>
+
+        </div>
+
+        <div id="loading" class="loading">
+            ⏳ AI is analyzing your report...
+        </div>
+
+        <div id="result" class="result">
+
+            <h2>AI Analysis</h2>
+
+            <div id="output"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Google Gemini SDK -->
+    <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.run/@google/genai"
+      }
+    }
+    </script>
+
+    <!-- JavaScript -->
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
